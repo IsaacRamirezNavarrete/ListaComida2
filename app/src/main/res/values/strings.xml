@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ListaComida</string>
+
+    <string name="desayuno_name">Desayuno</string>
+    <string name="desayuno_precio">$80</string>
+    <string name="desayuno_oferta">-10% en combo</string>
+
+    <string name="hamburguesa_name">Hamburguesa</string>
+    <string name="hamburguesa_precio">$120</string>
+    <string name="hamburguesa_oferta">2x1 los viernes</string>
+
+    <string name="pizza_name">Pizza</string>
+    <string name="pizza_precio">$150</string>
+    <string name="pizza_oferta">Gratis bebida chica</string>
+
+    <string name="postre_name">Postre</string>
+    <string name="postre_precio">$60</string>
+    <string name="postre_oferta">-$5 en cafe chico</string>
+
+    <string name="pozole_name">Pozole</string>
+    <string name="pozole_precio">$75</string>
+    <string name="pozole_oferta">Tostadas Gratis</string>
+
+    <string name="tacos_name">Tacos</string>
+    <string name="tacos_precio">$15 por unidad</string>
+    <string name="tacos_oferta">5x4</string>
+
+</resources>
